@@ -1,3 +1,5 @@
+@import "katex/dist/katex.min.css";
+
 :root {
   --ifm-color-primary: #3d6b60;
   --ifm-color-primary-dark: #376056;
@@ -89,4 +91,9 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--ifm-color-prima
   .blog-post-page article .markdown { font-size: 15px; }
   .theme-layout-footer { padding-inline: 10px; }
 }
+.katex-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
